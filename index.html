@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — EnglishLab</title>
+  <style>
+    :root {
+      --primary: #E91E63;
+      --secondary: #1251B0;
+      --bg: #F7F8FC;
+      --surface: #FFFFFF;
+      --text: #1B2032;
+      --muted: #667085;
+      --border: #EAECF5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Arabic", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), #C2185B);
+      color: #FFFFFF;
+      padding: 40px 20px 32px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+    header p {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 1rem;
+    }
+    .lang-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+    }
+    .lang-btn {
+      border: 1.5px solid rgba(255, 255, 255, 0.5);
+      background: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .lang-btn.active {
+      background: #FFFFFF;
+      color: var(--primary);
+      border-color: #FFFFFF;
+    }
+    main {
+      max-width: 820px;
+      margin: -20px auto 48px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 10px 30px rgba(18, 81, 176, 0.06);
+    }
+    .policy-section { display: none; }
+    .policy-section.active { display: block; }
+    h2 {
+      color: var(--secondary);
+      font-size: 1.25rem;
+      margin-top: 28px;
+      margin-bottom: 10px;
+    }
+    h2:first-of-type { margin-top: 8px; }
+    p, li { color: var(--text); }
+    ul { padding-inline-start: 22px; }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .badge {
+      display: inline-block;
+      background: #FDE8EF;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>EnglishLab</h1>
+    <p id="header-sub">Privacy Policy • English Way</p>
+    <div class="lang-bar" role="tablist" aria-label="Language">
+      <button class="lang-btn active" onclick="setLang('en')" id="btn-en">English</button>
+      <button class="lang-btn" onclick="setLang('ar')" id="btn-ar">العربية</button>
+      <button class="lang-btn" onclick="setLang('fr')" id="btn-fr">Français</button>
+      <button class="lang-btn" onclick="setLang('es')" id="btn-es">Español</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+
+      <!-- ENGLISH -->
+      <section class="policy-section active" id="sec-en" lang="en" dir="ltr">
+        <span class="badge">Privacy Policy</span>
+        <div class="meta">
+          <strong>App:</strong> EnglishLab (<code>com.englishway.englishlab</code>)<br />
+          <strong>Effective Date:</strong> December 17, 2026
+        </div>
+
+        <h2>1. Overview</h2>
+        <p>EnglishLab ("we", "our", or "the app") is an educational English learning application developed by English Way. We respect your privacy and are committed to protecting it. EnglishLab is designed to work offline-first without requiring user registration or accounts.</p>
+
+        <h2>2. Information We Collect</h2>
+        <p><strong>We do not collect, transmit, or sell personal information.</strong> Specifically:</p>
+        <ul>
+          <li>No account creation, name, email address, phone number, or location data is collected.</li>
+          <li>No microphone or camera recordings are made.</li>
+        </ul>
+
+        <h2>3. Local Data Storage on Your Device</h2>
+        <p>To provide your learning experience, EnglishLab stores the following data <strong>locally on your device only</strong>:</p>
+        <ul>
+          <li>Your learning progress, review schedule (SM-2), saved patterns, and mistake history (stored in a local SQLite database).</li>
+          <li>Your app preferences such as interface language, dark/light theme, daily goal, and audio playback settings.</li>
+        </ul>
+        <p>This data never leaves your device unless you uninstall the app or clear app storage, which permanently deletes it.</p>
+
+        <h2>4. Audio &amp; Text-to-Speech</h2>
+        <p>EnglishLab uses pre-bundled offline audio files and your device's built-in Text-to-Speech (TTS) engine to pronounce English sentences. No voice input is recorded.</p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>Because EnglishLab does not collect any personal data from any user, it is safe for learners of all ages.</p>
+
+        <h2>6. Changes to This Policy</h2>
+        <p>If we introduce new features in future updates (such as optional cloud sync or third-party advertising), we will update this Privacy Policy before those changes take effect.</p>
+
+        <h2>7. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, please contact us at:<br />
+        <strong>Email:</strong> <a href="mailto:atflilahoucine@gmail.com">atflilahoucine@gmail.com</a></p>
+      </section>
+
+      <!-- ARABIC -->
+      <section class="policy-section" id="sec-ar" lang="ar" dir="rtl">
+        <span class="badge">سياسة الخصوصية</span>
+        <div class="meta">
+          <strong>التطبيق:</strong> EnglishLab (<code>com.englishway.englishlab</code>)<br />
+          <strong>تاريخ السريان:</strong> 17 ديسمبر 2026
+        </div>
+
+        <h2>1. نظرة عامة</h2>
+        <p>تطبيق <strong>EnglishLab</strong> هو تطبيق تعليمي لتعلّم اللغة الإنجليزية عبر القوالب الجاهزة وتركيب الجمل، مقدّم من <strong>English Way</strong>. نحن نحترم خصوصيتك ونلتزم بحمايتها، وقد صُمّم التطبيق ليعمل دون الحاجة إلى إنشاء حساب أو تسجيل دخول.</p>
+
+        <h2>2. البيانات التي نجمعها</h2>
+        <p><strong>نحن لا نجمع أو نرسل أو نبيع أي بيانات شخصية.</strong> وبشكل محدد:</p>
+        <ul>
+          <li>لا يطلب التطبيق الاسم أو البريد الإلكتروني أو رقم الهاتف أو الموقع الجغرافي.</li>
+          <li>لا يقوم التطبيق بأي تسجيل صوتي عبر الميكروفون ولا يستخدم الكاميرا.</li>
+        </ul>
+
+        <h2>3. التخزين المحلي على جهازك</h2>
+        <p>لتقديم تجربة التعلّم، يحفظ تطبيق EnglishLab البيانات التالية <strong>محلياً على جهازك فقط</strong>:</p>
+        <ul>
+          <li>تقدّمك الدراسي، جدول المراجعة الذكية (SM-2)، القوالب المحفوظة، وسجل الأخطاء (في قاعدة بيانات SQLite محلية).</li>
+          <li>تفضيلات التطبيق مثل لغة الواجهة، الوضع الداكن/الفاتح، الهدف اليومي، وإعدادات النطق.</li>
+        </ul>
+        <p>تبقى هذه البيانات على جهازك فقط ولا تغادره، ويتم حذفها نهائياً عند مسح بيانات التطبيق أو إزالته.</p>
+
+        <h2>4. الصوت والنطق (Text-to-Speech)</h2>
+        <p>يستخدم التطبيق ملفات صوتية مدمجة تعمل دون إنترنت بالإضافة إلى محرك النطق المدمج في جهازك لقراءة الجمل الإنجليزية، ولا يتم تسجيل أي صوت من المستخدم.</p>
+
+        <h2>5. خصوصية الأطفال</h2>
+        <p>بما أن التطبيق لا يجمع أي بيانات شخصية من المستخدمين، فهو مناسب وآمن للمتعلمين من جميع الأعمار.</p>
+
+        <h2>6. التحديثات على هذه السياسة</h2>
+        <p>في حال إضافة ميزات جديدة مستقبلاً (مثل المزامنة السحابية الاختيارية أو الإعلانات)، سيتم تحديث هذه السياسة قبل تفعيل تلك الميزات.</p>
+
+        <h2>7. تواصل معنا</h2>
+        <p>إذا كان لديك أي استفسار حول سياسة الخصوصية، يمكنك التواصل معنا عبر البريد الإلكتروني:<br />
+        <strong>البريد الإلكتروني:</strong> <a href="mailto:atflilahoucine@gmail.com">atflilahoucine@gmail.com</a></p>
+      </section>
+
+      <!-- FRENCH -->
+      <section class="policy-section" id="sec-fr" lang="fr" dir="ltr">
+        <span class="badge">Politique de confidentialité</span>
+        <div class="meta">
+          <strong>Application :</strong> EnglishLab (<code>com.englishway.englishlab</code>)<br />
+          <strong>Date d'effet :</strong> 17 décembre 2026
+        </div>
+
+        <h2>1. Aperçu</h2>
+        <p>EnglishLab est une application éducative d'apprentissage de l'anglais développée par English Way. Nous respectons votre vie privée et l'application est conçue pour fonctionner hors ligne sans création de compte.</p>
+
+        <h2>2. Données collectées</h2>
+        <p><strong>Nous ne collectons, ne transmettons et ne vendons aucune donnée personnelle.</strong></p>
+        <ul>
+          <li>Aucun nom, adresse e-mail, numéro de téléphone ou donnée de localisation n'est demandé.</li>
+          <li>Aucun enregistrement audio ou vidéo n'est effectué.</li>
+        </ul>
+
+        <h2>3. Stockage local sur votre appareil</h2>
+        <p>Les données suivantes sont enregistrées <strong>uniquement en local sur votre appareil</strong> :</p>
+        <ul>
+          <li>Votre progression, votre calendrier de révision (SM-2), vos modèles enregistrés et votre historique d'erreurs (base SQLite locale).</li>
+          <li>Vos préférences (langue, thème clair/sombre, objectif quotidien et paramètres audio).</li>
+        </ul>
+
+        <h2>4. Audio et synthèse vocale</h2>
+        <p>EnglishLab utilise des fichiers audio intégrés hors ligne et le moteur de synthèse vocale (TTS) de votre appareil pour prononcer les phrases anglaises.</p>
+
+        <h2>5. Confidentialité des enfants</h2>
+        <p>Comme aucune donnée personnelle n'est collectée, l'application convient aux apprenants de tous âges.</p>
+
+        <h2>6. Modifications de cette politique</h2>
+        <p>Si de nouvelles fonctionnalités impliquant des services tiers sont ajoutées à l'avenir, cette politique sera mise à jour en conséquence.</p>
+
+        <h2>7. Nous contacter</h2>
+        <p>Pour toute question concernant cette politique de confidentialité :<br />
+        <strong>E-mail :</strong> <a href="mailto:atflilahoucine@gmail.com">atflilahoucine@gmail.com</a></p>
+      </section>
+
+      <!-- SPANISH -->
+      <section class="policy-section" id="sec-es" lang="es" dir="ltr">
+        <span class="badge">Política de privacidad</span>
+        <div class="meta">
+          <strong>Aplicación:</strong> EnglishLab (<code>com.englishway.englishlab</code>)<br />
+          <strong>Fecha de entrada en vigor:</strong> 17 de diciembre de 2026
+        </div>
+
+        <h2>1. Resumen</h2>
+        <p>EnglishLab es una aplicación educativa para aprender inglés desarrollada por English Way. Respetamos tu privacidad y la aplicación funciona sin conexión y sin necesidad de crear una cuenta.</p>
+
+        <h2>2. Información que recopilamos</h2>
+        <p><strong>No recopilamos, transmitimos ni vendemos información personal.</strong></p>
+        <ul>
+          <li>No solicitamos nombre, correo electrónico, número de teléfono ni ubicación.</li>
+          <li>No grabamos audio ni accedemos a la cámara.</li>
+        </ul>
+
+        <h2>3. Almacenamiento local en tu dispositivo</h2>
+        <p>Los siguientes datos se almacenan <strong>únicamente de forma local en tu dispositivo</strong>:</p>
+        <ul>
+          <li>Tu progreso de aprendizaje, calendario de repaso (SM-2), patrones guardados e historial de errores (base de datos SQLite local).</li>
+          <li>Tus preferencias de idioma, tema claro/oscuro, objetivo diario y ajustes de audio.</li>
+        </ul>
+
+        <h2>4. Audio y texto a voz (TTS)</h2>
+        <p>EnglishLab utiliza archivos de audio integrados sin conexión y el motor de texto a voz de tu dispositivo para pronunciar las frases en inglés.</p>
+
+        <h2>5. Privacidad infantil</h2>
+        <p>Al no recopilar datos personales, la aplicación es segura para estudiantes de todas las edades.</p>
+
+        <h2>6. Cambios en esta política</h2>
+        <p>Si en el futuro se añaden nuevas funciones con servicios de terceros, actualizaremos esta Política de privacidad.</p>
+
+        <h2>7. Contacto</h2>
+        <p>Si tienes preguntas sobre esta Política de privacidad, contáctanos en:<br />
+        <strong>Correo electrónico:</strong> <a href="mailto:atflilahoucine@gmail.com">atflilahoucine@gmail.com</a></p>
+      </section>
+
+    </div>
+    <footer>© 2026 English Way • EnglishLab</footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('.policy-section').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+      const sec = document.getElementById('sec-' + lang);
+      const btn = document.getElementById('btn-' + lang);
+      if (sec) sec.classList.add('active');
+      if (btn) btn.classList.add('active');
+      document.documentElement.lang = lang;
+      document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+    }
+  </script>
+</body>
+</html>
